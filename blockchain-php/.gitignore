@@ -1,0 +1,10 @@
+# Données de chaîne (persistance locale)
+chain_data.json
+chain_data.json.tmp
+chain_*.tmp
+*.tmp
+
+# Logs et fichiers système
+*.log
+.DS_Store
+Thumbs.db

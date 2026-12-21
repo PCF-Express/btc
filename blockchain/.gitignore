@@ -1,0 +1,9 @@
+# Données de chaîne locales
+chain_data.json
+*.tmp
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
